@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CSS only -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+
+    <!-- JavaScript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" crossorigin="anonymous"></script>
+
+    <!-- font -->
+    <!-- icon image -->
+    <link rel="icon" href="">
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="stylesheet.css" />
+    <!-- tab title -->
+    <title>About us</title>
+
+    <!--font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Special+Elite&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!--nav bar-->
+    <nav class="navbar navbar-expand-lg c1 ">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <a class="navbar-brand" href="index.html">
+                <img src="images123/logo1.jpeg" alt="Logo" width="180" height="40" class="d-inline-block align-text-top">
+            </a>
+        </div>
+        <div class="collapse navbar-collapse me-4" height="40" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link mx-2" href="aboutus.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link mx-2" href="pizzas.html">Pizzas</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link mx-2" href="reviews.html">Reviews</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link mx-2" href="games.html">Games</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+
+
+    <section id="games" class="c3 pt-2 pb-5">
+        <!--gobble pizza-->
+        <h1 class="display-3 text-center c5">GOBBLE THE PIZZA!!</h1>
+        <div class="container">
+            <div class="gobble text-center">
+                <button onclick="document.getElementById('myImage').src='images123/pizza234.png'" class="fs-3 c12 px-3 py-2">gobble the pizza</button>
+
+                <img id="myImage" src="images123/pizza123.png" style="width:35%">
+
+                <button onclick="document.getElementById('myImage').src='images123/pizza345.png'" class="fs-3 c12 px-3 py-2">finish the pizza</button>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <section id="games2" class="  c13 py-5">
+        <div class="container">
+            <h1 class="display-3 text-center c16 ">MAKE A PIZZA!!</h1>
+            <div class="container pt-4">
+                <div class="row make">
+                    <div class="col-12 col-md-4 saucecheese  ">
+                        <h1 class="c14 display-4 ">STEP1:<br /> ADD SAUCE AND CHEESE</h1>
+                        <button onclick="document.getElementById('makepizza').src='images123/tsauce.png'" class="fs-2 px-4 py-2 c12">Add sauce</button>
+                        <button onclick="document.getElementById('makepizza').src='images123/cheese.png'" class="fs-2 px-4 py-2 c12">Add cheese</button>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <img id="makepizza" src="images123/dough.png" style="width:100%">
+                    </div>
+                    <div class="col-12 col-md-4  toppings ">
+                        <h1 class="c14 display-4 ">STEP2:<br /> CHOOSE YOUR TOPPING</h1>
+                        <button onclick="document.getElementById('makepizza').src='images123/cheese.png'.src='images123/ppizza.png'" class="fs-2 px-3 py-2 c12">Add pepperoni</button>
+                        <button onclick="document.getElementById('makepizza').src='images123/cheese.png'.src='images123/spizza.png'" class="fs-2 px-4 py-2 c12">Add sausage</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!--footer-->
+    <section id="footer">
+        <div class="container-fluid c1 text-center" style="border:solid 1px #BF7C41;">
+            <h2 class="display-3 pt-2">WHATDAPIZZA?!</h2>
+            <p>Website designed, developed and created by Hebe Leung</p>
+            <p>Development resources from <a href="https://getbootstrap.com/">Bootstrap</a></p>
+        </div>
+    </section>
+
+</body>
+
+

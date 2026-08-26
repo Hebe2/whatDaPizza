@@ -1,0 +1,301 @@
+﻿body {
+}
+
+/*colour schemes*/
+.c1 {
+    background-color:#BA7C4F;
+    color:#F3DFC1;
+}
+
+.c2 {
+    background-color: #5D4F46;
+    color: #F3DFC1;
+}
+
+.c3 {
+    background-color: #F3DFC1;
+}
+
+.c4 {/*cream*/
+    color: #F3DFC1;
+}
+
+.c5 {/*orange*/
+    color: #FF6633;
+}
+
+.c6 {/*light brown*/
+    color: #D59F48;
+}
+
+.c7 {/*dark brown*/
+    color: #BF7C41;
+}
+
+.c8 {/*darkest brown*/
+    color: #5D4F46;
+}
+
+.c9 {
+    background-color: #F3DFC1;
+    color: #FF6633;
+}
+
+.c10 {
+    background-color: #F3DFC1;
+    color: #5D4F46;
+}
+
+.c11 {
+    background-color: #D59F48;
+}
+
+.c12 {
+    background-color: #5D4F46;
+    color: #F3DFC1;
+    border: solid 3px #BF7C41;
+    border-radius: 40px;
+}
+
+.c13 {
+    background-color: #BF7C41;
+}
+
+.c14 {
+    color: #393330;
+    text-shadow: 3px 0px 2px #F3DFC1;
+}
+
+.c15 {
+    color: #49403A;
+    text-shadow: 3px 0px 2px #F3DFC1;
+}
+
+.c16 {
+    color: #F3DFC1;
+    text-shadow: 6px -2px 1px #5D4F46;
+}
+
+.c17 {
+    background-color: #5D4F46;
+    color: #F3DFC1;
+    border: solid 3px #F3DFC1;
+    border-radius: 40px;
+}
+/*font*/
+h1 {
+    font-family: 'Bangers', cursive;
+}
+
+h2 {
+    font-family: 'Bangers', cursive;
+}
+
+h4 {
+    font-family: 'Bangers', cursive;
+}
+
+h5 {
+    font-family: 'Special Elite', cursive;
+}
+
+p {
+    font-family: 'Special Elite', cursive;
+}
+
+.text-2 ul li {
+    font-family: 'Special Elite', cursive;
+}
+
+.gobble button {
+    font-family: 'Bangers', cursive;
+}
+
+.make button {
+    font-family: 'Bangers', cursive;
+}
+
+/*navbar*/
+#navbarNav ul li a {
+    color: #F3DFC1;
+    font-family: 'Bangers', cursive;
+    font-size: 25px;
+}
+
+/*banner*/
+#banner {
+    height: 90vh;
+    background-image: url('images123/bannerfinal.jpg');
+    background-repeat:no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+@media screen and (max-width: 850px){
+    #banner{
+        height:60vh;
+    }
+}
+
+/*second part homepage*/
+.text-2 {
+    border: solid 3px #F3DFC1;
+}
+
+
+/*about us*/
+#about-1{
+    background-color:#000000;
+}
+
+.about-text {
+    border: solid 5px #5D4F46;
+}
+
+/*about us part 2*/
+#about-2 {
+    height:100vh;
+    background-image: url('images123/about-21.jpeg');
+    background-position: center;
+    background-size: cover;
+}
+
+.about-2 {
+    float: right;
+    background-color: rgba(93, 79, 70, 0.6);
+    width: 50%;
+    height: 100vh;
+    border: solid 5px #5D4F46;
+}
+
+#about-2 p {
+    font-size:2vw;
+}
+
+@media screen and (max-width: 850px) {
+    .about-2 { 
+        width: 100%;
+        height:60vh;
+    }
+    #about-2{
+        height:60vh;
+    }
+    #about-2 p {
+        font-size: 4vw;
+    }
+
+}
+
+/*pizza page*/
+#pizza {
+    background-color: #5D4F46;
+    border: solid #5D4F46 1px;
+}
+
+.pizzaimg img {
+    border-radius: 50%;
+    border: solid 5px #F3DFC1;
+    object-fit:contain;
+}
+
+.carousel-inner img {
+    border-radius: 50%;
+    border: solid 5px #F3DFC1;
+    background-color:black;
+}
+
+
+/*rank*/
+#rank {
+    background-color: #D59F48;
+    border: solid 5px #BF7C41;
+}
+
+.rank-h {
+    border: solid 3px #5D4F46;
+}
+
+.rank img {
+    border-radius: 50%;
+    border: solid 5px #5D4F46;
+}
+
+.rank-t {
+    border: solid 5px #FF6633;
+}
+
+.rank h1 {
+    text-shadow: 4px 4px 3px #5D4F46;
+}
+
+/*reviews*/
+#reviews {
+    background-color: #5D4F46;
+}
+
+.review-b {
+    border: solid 5px #D59F48;
+}
+
+.review-b h2 {
+    text-shadow: 3px 3px 3px #FF6633;
+}
+
+
+.review-t {
+    border-top: solid 5px #D59F48;
+    border-right: solid 5px #D59F48;
+}
+
+@media (max-width:760px) {
+    .review-t {
+        border-right: 0px solid;
+    }
+}
+
+
+.review-t2 {
+    border-top: solid 5px #D59F48;
+}
+
+#reviews2 {
+    background-color: #BF7C41;
+}
+
+.review2-b {
+    border: solid 1px #BF7C41;
+}
+
+.review2-b h1 {
+    text-shadow: 3px 3px 3px #5D4F46;
+}
+
+.review2-t {
+    border: solid 5px #5D4F46;
+}
+
+.re-2 img {
+    border-radius: 50%;
+    border: solid 5px #5D4F46;
+}
+
+/*games*/
+#games h1 {
+    text-shadow: 4px 2px 1px #5D4F46;
+}
+
+
+/*footer*/
+#footer a {
+    color: #5D4F46;
+}
+
+#footer a:hover {
+    color: #FF6633;
+}
+
+#footer h2 {
+    text-shadow: 3px 3px 3px #5D4F46;
+}
+    
+

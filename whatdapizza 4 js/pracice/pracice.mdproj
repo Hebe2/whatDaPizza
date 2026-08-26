@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Default</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ItemType>GenericProject</ItemType>
+    <ProjectGuid>{3DA6534D-5286-4CBD-A8C7-11AD27C8E5CC}</ProjectGuid>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Default|AnyCPU' ">
+    <OutputPath>.\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="index.html" />
+    <None Include="stylesheet.css" />
+    <None Include="aboutus.html" />
+    <None Include="pizzas.html" />
+    <None Include="images123\mushroom.jpg" />
+    <None Include="images123\marsh.jpg" />
+    <None Include="images123\banner.jpg" />
+    <None Include="images123\carrot.jpg" />
+    <None Include="images123\peanut.jpg" />
+    <None Include="images123\4thpage.jpeg" />
+    <None Include="images123\sourcream.jpg" />
+    <None Include="images123\aboutus2.png" />
+    <None Include="images123\logo1.jpeg" />
+    <None Include="images123\banner1.jpg" />
+    <None Include="images123\banner2.jpeg" />
+    <None Include="images123\bannerfinal.jpg" />
+    <None Include="reviews.html" />
+    <None Include="images123\about1.jpg" />
+    <None Include="images123\aboutus.1.jpeg" />
+    <None Include="images123\about-2.jpg" />
+    <None Include="images123\about-2!.jpeg" />
+    <None Include="images123\about-21.jpeg" />
+    <None Include="images123\about--2.jpg" />
+    <None Include="images123\carrot1.jpg" />
+    <None Include="images123\carrot2.jpg" />
+    <None Include="images123\carrot3.png" />
+    <None Include="images123\marsh2.jpg" />
+    <None Include="images123\mush2.jpg" />
+    <None Include="images123\peanut2.jpg" />
+    <None Include="images123\peanut3.jpg" />
+    <None Include="images123\peanut4.jpg" />
+    <None Include="images123\sour.jpg" />
+    <None Include="javascript.js" />
+    <None Include="images123\pizzaa.png" />
+    <None Include="images123\pizza.png" />
+    <None Include="images123\pizza1.png" />
+    <None Include="images123\pizza2.png" />
+    <None Include="games.html" />
+    <None Include="images123\dough.jpg" />
+    <None Include="images123\dough.png" />
+    <None Include="images123\tsauce.png" />
+    <None Include="images123\cheese.png" />
+    <None Include="images123\pep.png" />
+    <None Include="images123\saus.png" />
+    <None Include="images123\pizza123.png" />
+    <None Include="images123\pizza234.png" />
+    <None Include="images123\pizza345.png" />
+    <None Include="images123\ppizza.png" />
+    <None Include="images123\spizza.png" />
+  </ItemGroup>
+</Project>
